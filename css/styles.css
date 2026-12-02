@@ -226,11 +226,10 @@ main > article img {
 main > article h2 {
 	grid-area: 1 / 1;
 	align-self: center;
-	justify-self: center; 
-	white-space: no wrap ; 
+	justify-self: center;  
 	color: var(--color4);
 	font-family: var(--font-tertiary);
-	font-size: 30px;
+	font-size: 40px;
 	font-weight: 800;
 	letter-spacing: 3px;
 	text-transform: uppercase;
