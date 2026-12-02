@@ -227,9 +227,10 @@ main > article h2 {
 	grid-area: 1 / 1;
 	align-self: center;
 	justify-self: center; 
+	white-space: no wrap ; 
 	color: var(--color4);
 	font-family: var(--font-tertiary);
-	font-size: 40px;
+	font-size: 30px;
 	font-weight: 800;
 	letter-spacing: 3px;
 	text-transform: uppercase;
